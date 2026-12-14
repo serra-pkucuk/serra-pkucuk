@@ -10,7 +10,20 @@ I am developing practical experience across software engineering, systems progra
 **Hardware Description:** Verilog HDL  
 **Tools and Concepts:** Git, GitHub, GNU Make, Java Swing, ncurses, object-oriented programming, data structures, file I/O, and digital logic
 
-## Selected Projects
+## Featured projects
+
+What survives a power cut during a sensor write? These two projects follow a reading from a microcontroller to a desktop diagnostic tool.
+
+| Project | Engineering focus | Verified results |
+| --- | --- | --- |
+| [Aftercut](https://github.com/serra-pkucuk/serra-pkucuk/tree/main/aftercut) | Embedded C · ATmega328P · EEPROM · CRC · UART | 72 write-boundary cases, 128 single-bit faults and a simulated AVR run |
+| [TraceScope](https://github.com/serra-pkucuk/serra-pkucuk/tree/main/tracescope) | Java · Swing · object-oriented rule engine | Detects a spike, flatline, missing record and restart in the C demo |
+
+[![TraceScope analyzing the Aftercut demo](https://raw.githubusercontent.com/serra-pkucuk/serra-pkucuk/main/tracescope/preview.png)](https://github.com/serra-pkucuk/serra-pkucuk/tree/main/tracescope)
+
+Run `sh verify.sh` from the repository root with a C11 compiler, Make and JDK 17+ to reproduce the demo without hardware.
+
+## Course projects
 
 | Project | Technologies | Description |
 | --- | --- | --- |
