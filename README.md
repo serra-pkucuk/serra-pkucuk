@@ -6,8 +6,8 @@ I am developing practical experience across software engineering, systems progra
 
 ## Technical Skills
 
-**Programming:** C, C++, Java, Python  
-**Hardware Description:** Verilog HDL  
+**Programming:** C, C++, Java, Python<br>
+**Hardware Description:** Verilog HDL<br>
 **Tools and Concepts:** Git, GitHub, GNU Make, Java Swing, ncurses, object-oriented programming, data structures, file I/O, and digital logic
 
 ## Featured projects
@@ -16,12 +16,10 @@ What survives a power cut during a sensor write? These two projects follow a rea
 
 | Project | Engineering focus | Verified results |
 | --- | --- | --- |
-| [Aftercut](https://github.com/serra-pkucuk/serra-pkucuk/tree/main/aftercut) | Embedded C · ATmega328P · EEPROM · CRC · UART | 72 write-boundary cases, 128 single-bit faults and a simulated AVR run |
-| [TraceScope](https://github.com/serra-pkucuk/serra-pkucuk/tree/main/tracescope) | Java · Swing · object-oriented rule engine | Detects a spike, flatline, missing record and restart in the C demo |
+| [Aftercut](https://github.com/serra-pkucuk/aftercut) | Embedded C · ATmega328P · EEPROM · CRC · UART | 72 write-boundary cases, 128 single-bit faults and a simulated AVR run |
+| [TraceScope](https://github.com/serra-pkucuk/tracescope) | Java · Swing · object-oriented rule engine | Detects a spike, flatline, missing record and restart in the C demo |
 
-[![TraceScope analyzing the Aftercut demo](https://raw.githubusercontent.com/serra-pkucuk/serra-pkucuk/main/tracescope/preview.png)](https://github.com/serra-pkucuk/serra-pkucuk/tree/main/tracescope)
-
-Run `sh verify.sh` from the repository root with a C11 compiler, Make and JDK 17+ to reproduce the demo without hardware.
+[![TraceScope analyzing the Aftercut demo](https://raw.githubusercontent.com/serra-pkucuk/tracescope/main/preview.png)](https://github.com/serra-pkucuk/tracescope)
 
 ## Course projects
 
